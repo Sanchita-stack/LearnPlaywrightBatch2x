@@ -1,0 +1,11 @@
+var _a= 10;
+var $b= 20;
+var c= 30;
+var abc123= 35;
+var Name= "John";
+var _name= "Doe";
+var $name= "Smith";
+var name= "Alice";
+var _123abc= 40;
+var $123abc= 45;
+var abc_123= 50;    
